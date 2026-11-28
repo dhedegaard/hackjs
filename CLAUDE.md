@@ -8,7 +8,7 @@ A TypeScript implementation of the Hack computer from [nand2tetris](https://www.
 
 ## Commands
 
-The project runs on [Bun](https://bun.sh) as the primary toolchain — no Jest, no build step. Node (≥ 24) and Deno (2.x) are supported secondary test runtimes via their built-in `node:test` implementations.
+The project runs on [Bun](https://bun.sh) as the primary toolchain — no Jest, no build step. Node (26) and Deno (2.x) are supported secondary test runtimes via their built-in `node:test` implementations.
 
 - `bun test` — run the test suite (`bun test --watch` for watch mode).
 - `bun test src/gates/elementary.test.ts` — run a single test file.
